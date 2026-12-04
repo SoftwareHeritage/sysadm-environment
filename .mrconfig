@@ -33,3 +33,6 @@ fixups =
 
 [objstorage-ansible]
 checkout = git clone git@gitlab.softwareheritage.org:/infra-private/objstorage-ansible.git -b swh
+
+[swh-static-websites]
+checkout = git clone git@gitlab.softwareheritage.org/swh/infra/swh-static-websites.git
